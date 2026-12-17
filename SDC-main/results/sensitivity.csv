@@ -1,0 +1,17 @@
+﻿test,scene,n,MA,OPT,gain_pct
+at_least_30_points,all,54,3.75897053,3.63552894,3.28392032
+equal_collection_weight,all,24,3.70499098,3.59410311,2.99293237
+pooled_RMSE,all,1,3.9684819,3.84363434,3.14597766
+at_least_30_points,fast,24,3.48707649,3.26176678,6.46127808
+equal_collection_weight,fast,14,3.02071514,2.85965446,5.33187262
+pooled_RMSE,fast,1,3.4926497,3.34243952,4.30075148
+at_least_30_points,stop,54,4.60769157,4.55094169,1.23163358
+equal_collection_weight,stop,24,4.56533395,4.5121195,1.16562014
+pooled_RMSE,stop,1,5.06389023,4.98176054,1.62186947
+at_least_30_points,turn,53,3.22523859,3.16269296,1.93925578
+equal_collection_weight,turn,24,3.21502839,3.14680045,2.1221567
+pooled_RMSE,turn,1,3.43977329,3.36436908,2.19212738
+exclude_interpolated_from_scoring,all,54,3.73254704,3.60789539,3.33958679
+exclude_interpolated_from_scoring,fast,31,3.08754442,2.87797055,6.78771999
+exclude_interpolated_from_scoring,stop,54,4.5203773,4.47099617,1.09241163
+exclude_interpolated_from_scoring,turn,54,3.20616448,3.13709105,2.15439439

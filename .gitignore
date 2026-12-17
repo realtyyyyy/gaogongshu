@@ -1,0 +1,12 @@
+sdc2023/
+SDC-input-cache/
+**/results/tracks/
+*.npz
+*.zip
+*.pyc
+__pycache__/
+.venv/
+.env
+.env.*
+node_modules/
+.DS_Store
